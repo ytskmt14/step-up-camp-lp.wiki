@@ -20,4 +20,4 @@ $ yarn serve
 ```
 
 ## Document
-WIP
+[Git-Flow](https://github.com/ytskmt14/step-up-camp-lp/wiki/Git-Flow)
