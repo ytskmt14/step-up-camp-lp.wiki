@@ -11,3 +11,7 @@
 |feature|features/*|タスク単位での作業ブランチ。*は任意。タスク番号orタスク概要|develop|
 |bugfix|bugfix/*|本番稼働中のシステムで不具合があった場合の対応ブランチ。*は、対応内容概要|develop|
 
+## 運用フロー
+イメージは下記の通り。
+
+![git-flow](https://drive.google.com/file/d/1uRHgPxSrynKYU6Q1IfQcJoPFg7ULPm_L/view?usp=sharing)
