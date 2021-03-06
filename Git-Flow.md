@@ -14,4 +14,4 @@
 ## 運用フロー
 イメージは下記の通り。
 
-![git-flow](https://drive.google.com/file/d/1uRHgPxSrynKYU6Q1IfQcJoPFg7ULPm_L/view?usp=sharing)
+![git-flow](https://user-images.githubusercontent.com/13798862/110196355-4b10a980-7e87-11eb-89c2-cfd0bdc76abe.jpg)
